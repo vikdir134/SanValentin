@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>14 de Febrero 💘</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg">
+    <div class="glow"></div>
+    <div class="lightning"></div>
+    <div class="lightning two"></div>
+    <div class="lightning three"></div>
+  </div>
+
+  <main class="wrap">
+    <section class="card" id="screenQuestion" aria-live="polite">
+
+      <h1 class="title">¿Quieres ser mi San Valentín? 💖</h1>
+      <p class="subtitle">Prometo cosas ricas y diverzao</p>
+
+      <div class="btnRow">
+        <button id="btnYes" class="btn yes" type="button">Sí 💗</button>
+        <button id="btnNo" class="btn no" type="button">No 🙃</button>
+      </div>
+
+      <p class="hint" id="hintNo">No presiones no XD</p>
+    </section>
+
+    <section class="card hidden" id="screenPlan">
+
+      <h2 class="title2">Oki amorsin 🥰</h2>
+      <p class="subtitle">Dime tu horario disponible y lo dejamos listo.</p>
+
+      <form id="planForm" class="form">
+        <label class="label">
+          ¿Mañana o tarde?
+          <select id="slot" class="input" required>
+            <option value="" selected disabled>Elige uno…</option>
+            <option value="mañana">En la mañana 🌤️</option>
+            <option value="tarde">En la tarde 🌇</option>
+          </select>
+        </label>
+
+        <label class="label">
+          Hora:
+          <input id="time" class="input" type="time" required />
+        </label>
+
+        <button class="btn send" type="submit">Enviar por WhatsApp 💬</button>
+      </form>
+
+      <button id="back" class="ghost" type="button">← Volver</button>
+    </section>
+  </main>
+
+  <!-- 🎵 Música local -->
+  <audio id="bgMusic" src="relampago.mp3" loop></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
